@@ -1,1 +1,2 @@
-Welcome to the YoonSik wiki!
+조윤식
+학습했던 내용들을 모아서 정리해 놓은 공간
